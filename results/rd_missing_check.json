@@ -1,0 +1,52 @@
+{
+ "coverage_all": 0.39407524792965953,
+ "coverage_test": 0.5297645425271057,
+ "bands_test": [
+  [
+   "high",
+   0.05,
+   5980
+  ],
+  [
+   "low",
+   0.0287,
+   3383
+  ],
+  [
+   "mid",
+   0.042,
+   5977
+  ],
+  [
+   "none reported",
+   0.0446,
+   15917
+  ],
+  [
+   "zero",
+   0.0316,
+   2592
+  ]
+ ],
+ "variants": {
+  "no R&D": {
+   "hits100": 8.6667,
+   "top10": 0.0789,
+   "auc": 0.6275
+  },
+  "reports-R&D flag only": {
+   "hits100": 8.5556,
+   "top10": 0.0841,
+   "auc": 0.6295
+  },
+  "full R&D (frozen)": {
+   "hits100": 10.2222,
+   "top10": 0.0859,
+   "auc": 0.6372
+  }
+ },
+ "perm_auc_drop": {
+  "shuffle all (incl. missing)": 0.02,
+  "shuffle among reporters only": 0.02
+ }
+}

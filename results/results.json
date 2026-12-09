@@ -1,0 +1,1001 @@
+{
+ "data": {
+  "rows": 195620,
+  "firms": 20821,
+  "base_rate": 0.0470709,
+  "rows_per_year": 5015.9
+ },
+ "tuning": {
+  "chosen": {
+   "learning_rate": 0.05,
+   "max_iter": 150,
+   "max_leaf_nodes": 31,
+   "min_samples_leaf": 1000
+  },
+  "hits_range": [
+   17.7,
+   19.7
+  ],
+  "auc_range": [
+   0.618525,
+   0.621032
+  ]
+ },
+ "leaf_sweep": [
+  {
+   "min_leaf": 20,
+   "train_auc": 0.7869,
+   "test_auc": 0.6159,
+   "gap": 0.1709
+  },
+  {
+   "min_leaf": 100,
+   "train_auc": 0.7826,
+   "test_auc": 0.6176,
+   "gap": 0.165
+  },
+  {
+   "min_leaf": 300,
+   "train_auc": 0.774,
+   "test_auc": 0.619,
+   "gap": 0.155
+  },
+  {
+   "min_leaf": 1000,
+   "train_auc": 0.7491,
+   "test_auc": 0.621,
+   "gap": 0.1281
+  },
+  {
+   "min_leaf": 3000,
+   "train_auc": 0.7205,
+   "test_auc": 0.6221,
+   "gap": 0.0984
+  },
+  {
+   "min_leaf": 10000,
+   "train_auc": 0.6632,
+   "test_auc": 0.6224,
+   "gap": 0.0408
+  }
+ ],
+ "check": [
+  {
+   "model": "industry clue only",
+   "hits100": 5.2,
+   "chance100": 4.629,
+   "top10": 0.0515,
+   "base": 0.0463,
+   "auc": 0.5426,
+   "years_beat_chance": 6,
+   "n_years": 10
+  },
+  {
+   "model": "logistic regression",
+   "hits100": 5.7,
+   "chance100": 4.629,
+   "top10": 0.0604,
+   "base": 0.0463,
+   "auc": 0.5691,
+   "years_beat_chance": 6,
+   "n_years": 10
+  },
+  {
+   "model": "gradient boosting (Group A)",
+   "hits100": 9.4,
+   "chance100": 4.629,
+   "top10": 0.0772,
+   "base": 0.0463,
+   "auc": 0.6155,
+   "years_beat_chance": 10,
+   "n_years": 10
+  },
+  {
+   "model": "gradient boosting + R&D",
+   "hits100": 11.1,
+   "chance100": 4.629,
+   "top10": 0.0818,
+   "base": 0.0463,
+   "auc": 0.6247,
+   "years_beat_chance": 10,
+   "n_years": 10
+  }
+ ],
+ "exam": {
+  "ml": {
+   "hits100": 10.2222,
+   "chance100": 4.27396,
+   "top10": 0.0859028,
+   "base": 0.0427396,
+   "auc": 0.63722,
+   "years_beat_chance": 9,
+   "n_years": 9
+  },
+  "logit": {
+   "hits100": 5.0,
+   "chance100": 4.27396,
+   "top10": 0.054069,
+   "base": 0.0427396,
+   "auc": 0.57507,
+   "years_beat_chance": 4,
+   "n_years": 9
+  },
+  "industry": {
+   "hits100": 5.0,
+   "chance100": 4.27396,
+   "top10": 0.0487344,
+   "base": 0.0427396,
+   "auc": 0.554833,
+   "years_beat_chance": 5,
+   "n_years": 9
+  },
+  "placebo": [
+   {
+    "hits100": 3.77778,
+    "chance100": 4.27396,
+    "top10": 0.0398838,
+    "base": 0.0427396,
+    "auc": 0.509729,
+    "years_beat_chance": 3,
+    "n_years": 9
+   },
+   {
+    "hits100": 3.33333,
+    "chance100": 4.27396,
+    "top10": 0.0334654,
+    "base": 0.0427396,
+    "auc": 0.49646,
+    "years_beat_chance": 2,
+    "n_years": 9
+   },
+   {
+    "hits100": 3.22222,
+    "chance100": 4.27396,
+    "top10": 0.0348896,
+    "base": 0.0427396,
+    "auc": 0.481232,
+    "years_beat_chance": 3,
+    "n_years": 9
+   }
+  ],
+  "total_hits": 92,
+  "expected_hits": 38.4656,
+  "binom_p": 3.33677e-14,
+  "years_beat_logit": 9,
+  "by_year": [
+   {
+    "year": 2015,
+    "ml_hits": 9,
+    "logit_hits": 5,
+    "industry_hits": 7,
+    "chance": 5.4,
+    "ml_auc": 0.622,
+    "logit_auc": 0.56
+   },
+   {
+    "year": 2016,
+    "ml_hits": 12,
+    "logit_hits": 5,
+    "industry_hits": 7,
+    "chance": 5.3,
+    "ml_auc": 0.629,
+    "logit_auc": 0.568
+   },
+   {
+    "year": 2017,
+    "ml_hits": 13,
+    "logit_hits": 4,
+    "industry_hits": 3,
+    "chance": 4.5,
+    "ml_auc": 0.644,
+    "logit_auc": 0.566
+   },
+   {
+    "year": 2018,
+    "ml_hits": 11,
+    "logit_hits": 8,
+    "industry_hits": 9,
+    "chance": 4.3,
+    "ml_auc": 0.633,
+    "logit_auc": 0.583
+   },
+   {
+    "year": 2019,
+    "ml_hits": 11,
+    "logit_hits": 3,
+    "industry_hits": 2,
+    "chance": 3.3,
+    "ml_auc": 0.62,
+    "logit_auc": 0.582
+   },
+   {
+    "year": 2020,
+    "ml_hits": 10,
+    "logit_hits": 5,
+    "industry_hits": 9,
+    "chance": 4.5,
+    "ml_auc": 0.681,
+    "logit_auc": 0.615
+   },
+   {
+    "year": 2021,
+    "ml_hits": 6,
+    "logit_hits": 5,
+    "industry_hits": 1,
+    "chance": 3.4,
+    "ml_auc": 0.63,
+    "logit_auc": 0.562
+   },
+   {
+    "year": 2022,
+    "ml_hits": 7,
+    "logit_hits": 2,
+    "industry_hits": 3,
+    "chance": 3.9,
+    "ml_auc": 0.636,
+    "logit_auc": 0.546
+   },
+   {
+    "year": 2023,
+    "ml_hits": 13,
+    "logit_hits": 8,
+    "industry_hits": 4,
+    "chance": 3.9,
+    "ml_auc": 0.642,
+    "logit_auc": 0.594
+   }
+  ]
+ },
+ "calibration": {
+  "table": [
+   {
+    "dec": 0,
+    "predicted": 0.014,
+    "actual": 0.0115,
+    "n": 3395
+   },
+   {
+    "dec": 1,
+    "predicted": 0.0236,
+    "actual": 0.0213,
+    "n": 3375
+   },
+   {
+    "dec": 2,
+    "predicted": 0.0303,
+    "actual": 0.0292,
+    "n": 3385
+   },
+   {
+    "dec": 3,
+    "predicted": 0.036,
+    "actual": 0.0346,
+    "n": 3385
+   },
+   {
+    "dec": 4,
+    "predicted": 0.0414,
+    "actual": 0.039,
+    "n": 3385
+   },
+   {
+    "dec": 5,
+    "predicted": 0.047,
+    "actual": 0.0416,
+    "n": 3391
+   },
+   {
+    "dec": 6,
+    "predicted": 0.0529,
+    "actual": 0.0423,
+    "n": 3378
+   },
+   {
+    "dec": 7,
+    "predicted": 0.0596,
+    "actual": 0.0558,
+    "n": 3385
+   },
+   {
+    "dec": 8,
+    "predicted": 0.0682,
+    "actual": 0.065,
+    "n": 3385
+   },
+   {
+    "dec": 9,
+    "predicted": 0.0922,
+    "actual": 0.0848,
+    "n": 3385
+   }
+  ],
+  "mean_pred": 0.0465291,
+  "mean_actual": 0.0425123,
+  "top100_pred": 0.118197,
+  "top100_actual": 0.102222
+ },
+ "importance": {
+  "log_mktcap": 0.0297,
+  "log_assets": 0.0224,
+  "rd_assets": 0.0189,
+  "ind_deals_12m": 0.0184,
+  "tobin_q": 0.0152,
+  "roa": 0.0125,
+  "ebitda_ev": 0.0076,
+  "ind_adj_ret": 0.0075,
+  "sales_growth": 0.0064,
+  "ppe_assets": 0.005,
+  "mb": 0.0027,
+  "leverage": 0.0025,
+  "roic": 0.0018,
+  "mismatch": -0.0001,
+  "cash_assets": -0.0007
+ },
+ "errors": {
+  "by_size": [
+   {
+    "size": "<$100m",
+    "picks": 148,
+    "hit_rate": 0.1216,
+    "failed": 0.0068
+   },
+   {
+    "size": "$100-500m",
+    "picks": 365,
+    "hit_rate": 0.0795,
+    "failed": 0.0027
+   },
+   {
+    "size": "$0.5-2bn",
+    "picks": 225,
+    "hit_rate": 0.1244,
+    "failed": 0.0
+   },
+   {
+    "size": ">$2bn",
+    "picks": 162,
+    "hit_rate": 0.1049,
+    "failed": 0.0
+   }
+  ],
+  "by_year": [
+   {
+    "year": 2015,
+    "top100_hit": 0.09,
+    "base_rate": 0.0538,
+    "lift": 1.6725
+   },
+   {
+    "year": 2016,
+    "top100_hit": 0.12,
+    "base_rate": 0.053,
+    "lift": 2.266
+   },
+   {
+    "year": 2017,
+    "top100_hit": 0.13,
+    "base_rate": 0.0452,
+    "lift": 2.8764
+   },
+   {
+    "year": 2018,
+    "top100_hit": 0.11,
+    "base_rate": 0.0433,
+    "lift": 2.5379
+   },
+   {
+    "year": 2019,
+    "top100_hit": 0.11,
+    "base_rate": 0.0328,
+    "lift": 3.3531
+   },
+   {
+    "year": 2020,
+    "top100_hit": 0.1,
+    "base_rate": 0.0454,
+    "lift": 2.205
+   },
+   {
+    "year": 2021,
+    "top100_hit": 0.06,
+    "base_rate": 0.0338,
+    "lift": 1.7729
+   },
+   {
+    "year": 2022,
+    "top100_hit": 0.07,
+    "base_rate": 0.0387,
+    "lift": 1.8092
+   },
+   {
+    "year": 2023,
+    "top100_hit": 0.13,
+    "base_rate": 0.0387,
+    "lift": 3.3628
+   }
+  ],
+  "failed_rate_top100": 0.00222222,
+  "universe_failed": 0.0179621
+ },
+ "layer": {
+  "signals_dev": [
+   {
+    "index": "failure flag (top 100)",
+    "picks/yr with flag": 13.45,
+    "takeover rate with": 0.0929,
+    "takeover rate without": 0.1618,
+    "failure rate with": 0.026,
+    "failure rate without": 0.0081
+   },
+   {
+    "index": "rival bought (top 100)",
+    "picks/yr with flag": 80.35,
+    "takeover rate with": 0.1749,
+    "takeover rate without": 0.0611,
+    "failure rate with": 0.0106,
+    "failure rate without": 0.0102
+   },
+   {
+    "index": "stopped guidance (prior guiders, all firms)",
+    "picks/yr with flag": 266.65,
+    "takeover rate with": 0.0411,
+    "takeover rate without": 0.0469,
+    "failure rate with": 0.0381,
+    "failure rate without": 0.0114
+   },
+   {
+    "index": "interim CEO (BoardEx-covered, all firms)",
+    "picks/yr with flag": 75.75,
+    "takeover rate with": 0.0634,
+    "takeover rate without": 0.0342,
+    "failure rate with": 0.0574,
+    "failure rate without": 0.0115
+   }
+  ],
+  "layer": [
+   {
+    "index": "development 1995-2014",
+    "top100_picks": 100.0,
+    "top100_hit": 0.1525,
+    "layer_picks": 70.0,
+    "layer_hit": 0.1843
+   },
+   {
+    "index": "exam 2015-2023",
+    "top100_picks": 100.0,
+    "top100_hit": 0.1022,
+    "layer_picks": 67.6667,
+    "layer_hit": 0.0936
+   }
+  ]
+ },
+ "backtest": {
+  "development 1995-2014": {
+   "top100": {
+    "annual return": 0.15315,
+    "volatility": 0.225411,
+    "Sharpe": 0.639182,
+    "max drawdown": -0.58598,
+    "4-factor alpha": 0.0566603,
+    "alpha t-stat": 2.18356,
+    "market beta": 1.01382,
+    "vs size-matched (per yr)": 0.0451983,
+    "information ratio": 0.388711,
+    "years beating size-matched": "14/20"
+   },
+   "top100 (2x costs)": {
+    "annual return": 0.142567,
+    "volatility": 0.226285,
+    "Sharpe": 0.596596,
+    "max drawdown": -0.59312,
+    "4-factor alpha": 0.0476621,
+    "alpha t-stat": 1.83096,
+    "market beta": 1.01412,
+    "vs size-matched (per yr)": 0.0361079,
+    "information ratio": 0.309616,
+    "years beating size-matched": "13/20"
+   },
+   "top100 (no costs)": {
+    "annual return": 0.163729,
+    "volatility": 0.224885,
+    "Sharpe": 0.681044,
+    "max drawdown": -0.578778,
+    "4-factor alpha": 0.0656585,
+    "alpha t-stat": 2.52752,
+    "market beta": 1.01352,
+    "vs size-matched (per yr)": 0.0542887,
+    "information ratio": 0.465548,
+    "years beating size-matched": "15/20"
+   },
+   "top50": {
+    "annual return": 0.131119,
+    "volatility": 0.238651,
+    "Sharpe": 0.533202,
+    "max drawdown": -0.583668,
+    "4-factor alpha": 0.0499347,
+    "alpha t-stat": 1.60288,
+    "market beta": 1.00972,
+    "vs size-matched (per yr)": 0.0308052,
+    "information ratio": 0.202012,
+    "years beating size-matched": "12/20"
+   },
+   "layer": {
+    "annual return": 0.174258,
+    "volatility": 0.213236,
+    "Sharpe": 0.748751,
+    "max drawdown": -0.565572,
+    "4-factor alpha": 0.0686836,
+    "alpha t-stat": 2.98027,
+    "market beta": 0.995232,
+    "vs size-matched (per yr)": 0.0635116,
+    "information ratio": 0.569018,
+    "years beating size-matched": "14/20"
+   },
+   "size-matched top100": {
+    "annual return": 0.107902,
+    "volatility": 0.20411,
+    "Sharpe": 0.484419,
+    "max drawdown": -0.59488,
+    "4-factor alpha": 0.00126841,
+    "alpha t-stat": 0.127803,
+    "market beta": 0.96054,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "universe_ew": {
+    "annual return": 0.109181,
+    "volatility": 0.200757,
+    "Sharpe": 0.494765,
+    "max drawdown": -0.58345,
+    "4-factor alpha": 0.00615269,
+    "alpha t-stat": 0.552663,
+    "market beta": 0.937637,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "market": {
+    "annual return": 0.0893773,
+    "volatility": 0.157748,
+    "Sharpe": 0.466941,
+    "max drawdown": -0.514774,
+    "4-factor alpha": -0.00213078,
+    "alpha t-stat": -0.725976,
+    "market beta": 1.00239,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   }
+  },
+  "exam 2015-2023": {
+   "top100": {
+    "annual return": 0.126381,
+    "volatility": 0.24962,
+    "Sharpe": 0.534981,
+    "max drawdown": -0.392921,
+    "4-factor alpha": 0.0537928,
+    "alpha t-stat": 1.87492,
+    "market beta": 0.954868,
+    "vs size-matched (per yr)": 0.0737662,
+    "information ratio": 0.884517,
+    "years beating size-matched": "8/9"
+   },
+   "top100 (2x costs)": {
+    "annual return": 0.118151,
+    "volatility": 0.249734,
+    "Sharpe": 0.505285,
+    "max drawdown": -0.405858,
+    "4-factor alpha": 0.0479923,
+    "alpha t-stat": 1.65601,
+    "market beta": 0.94426,
+    "vs size-matched (per yr)": 0.0663912,
+    "information ratio": 0.787665,
+    "years beating size-matched": "8/9"
+   },
+   "top100 (no costs)": {
+    "annual return": 0.13461,
+    "volatility": 0.249711,
+    "Sharpe": 0.56424,
+    "max drawdown": -0.379799,
+    "4-factor alpha": 0.0595933,
+    "alpha t-stat": 2.09125,
+    "market beta": 0.965475,
+    "vs size-matched (per yr)": 0.0811413,
+    "information ratio": 0.97625,
+    "years beating size-matched": "8/9"
+   },
+   "top50": {
+    "annual return": 0.106939,
+    "volatility": 0.262237,
+    "Sharpe": 0.453253,
+    "max drawdown": -0.422591,
+    "4-factor alpha": 0.0357303,
+    "alpha t-stat": 1.05927,
+    "market beta": 0.965274,
+    "vs size-matched (per yr)": 0.0591503,
+    "information ratio": 0.515325,
+    "years beating size-matched": "6/9"
+   },
+   "layer": {
+    "annual return": 0.133131,
+    "volatility": 0.250578,
+    "Sharpe": 0.55787,
+    "max drawdown": -0.381745,
+    "4-factor alpha": 0.0585027,
+    "alpha t-stat": 2.18885,
+    "market beta": 0.937691,
+    "vs size-matched (per yr)": 0.0768694,
+    "information ratio": 0.728369,
+    "years beating size-matched": "8/9"
+   },
+   "size-matched top100": {
+    "annual return": 0.0535128,
+    "volatility": 0.217803,
+    "Sharpe": 0.275107,
+    "max drawdown": -0.368385,
+    "4-factor alpha": -0.0180603,
+    "alpha t-stat": -1.26025,
+    "market beta": 0.925446,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "universe_ew": {
+    "annual return": 0.0569425,
+    "volatility": 0.210348,
+    "Sharpe": 0.292734,
+    "max drawdown": -0.371105,
+    "4-factor alpha": -0.0212076,
+    "alpha t-stat": -1.34099,
+    "market beta": 0.934538,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "market": {
+    "annual return": 0.115073,
+    "volatility": 0.160824,
+    "Sharpe": 0.662041,
+    "max drawdown": -0.246765,
+    "4-factor alpha": -0.00989555,
+    "alpha t-stat": -3.60858,
+    "market beta": 0.971859,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   }
+  },
+  "full 1995-2023": {
+   "top100": {
+    "annual return": 0.144775,
+    "volatility": 0.232844,
+    "Sharpe": 0.604723,
+    "max drawdown": -0.58598,
+    "4-factor alpha": 0.0541718,
+    "alpha t-stat": 2.57247,
+    "market beta": 0.987165,
+    "vs size-matched (per yr)": 0.0540642,
+    "information ratio": 0.504775,
+    "years beating size-matched": "22/29"
+   },
+   "top100 (2x costs)": {
+    "annual return": 0.134933,
+    "volatility": 0.233463,
+    "Sharpe": 0.566528,
+    "max drawdown": -0.59312,
+    "4-factor alpha": 0.0459661,
+    "alpha t-stat": 2.1762,
+    "market beta": 0.984231,
+    "vs size-matched (per yr)": 0.0455062,
+    "information ratio": 0.422975,
+    "years beating size-matched": "21/29"
+   },
+   "top100 (no costs)": {
+    "annual return": 0.154613,
+    "volatility": 0.232527,
+    "Sharpe": 0.642291,
+    "max drawdown": -0.578778,
+    "4-factor alpha": 0.0623776,
+    "alpha t-stat": 2.9594,
+    "market beta": 0.990098,
+    "vs size-matched (per yr)": 0.0626222,
+    "information ratio": 0.583723,
+    "years beating size-matched": "23/29"
+   },
+   "top50": {
+    "annual return": 0.123559,
+    "volatility": 0.245843,
+    "Sharpe": 0.507026,
+    "max drawdown": -0.583668,
+    "4-factor alpha": 0.044715,
+    "alpha t-stat": 1.79192,
+    "market beta": 0.986177,
+    "vs size-matched (per yr)": 0.039602,
+    "information ratio": 0.279377,
+    "years beating size-matched": "18/29"
+   },
+   "layer": {
+    "annual return": 0.161337,
+    "volatility": 0.225154,
+    "Sharpe": 0.681798,
+    "max drawdown": -0.565572,
+    "4-factor alpha": 0.0675393,
+    "alpha t-stat": 3.43224,
+    "market beta": 0.967756,
+    "vs size-matched (per yr)": 0.0676571,
+    "information ratio": 0.617151,
+    "years beating size-matched": "22/29"
+   },
+   "size-matched top100": {
+    "annual return": 0.0907287,
+    "volatility": 0.208239,
+    "Sharpe": 0.416787,
+    "max drawdown": -0.59488,
+    "4-factor alpha": -0.00630714,
+    "alpha t-stat": -0.774276,
+    "market beta": 0.948414,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "universe_ew": {
+    "annual return": 0.0926987,
+    "volatility": 0.203573,
+    "Sharpe": 0.430398,
+    "max drawdown": -0.58345,
+    "4-factor alpha": -0.00328449,
+    "alpha t-stat": -0.35951,
+    "market beta": 0.935387,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   },
+   "market": {
+    "annual return": 0.0972878,
+    "volatility": 0.158509,
+    "Sharpe": 0.528823,
+    "max drawdown": -0.514774,
+    "4-factor alpha": -0.00495513,
+    "alpha t-stat": -2.09607,
+    "market beta": 0.992338,
+    "vs size-matched (per yr)": null,
+    "information ratio": null,
+    "years beating size-matched": null
+   }
+  },
+  "turnover": {
+   "top100": 0.786466,
+   "top50": 0.813606,
+   "layer": 0.799208,
+   "universe_ew": 0.22572
+  },
+  "yearly": [
+   {
+    "hold_year": 1995,
+    "top100": 0.2969,
+    "size-matched top100": 0.3016,
+    "market": 0.257
+   },
+   {
+    "hold_year": 1996,
+    "top100": 0.5049,
+    "size-matched top100": 0.0618,
+    "market": 0.2876
+   },
+   {
+    "hold_year": 1997,
+    "top100": 0.5687,
+    "size-matched top100": 0.188,
+    "market": 0.2808
+   },
+   {
+    "hold_year": 1998,
+    "top100": 0.114,
+    "size-matched top100": 0.0064,
+    "market": 0.1879
+   },
+   {
+    "hold_year": 1999,
+    "top100": 0.0721,
+    "size-matched top100": 0.2595,
+    "market": 0.1106
+   },
+   {
+    "hold_year": 2000,
+    "top100": 0.0869,
+    "size-matched top100": 0.0425,
+    "market": -0.1613
+   },
+   {
+    "hold_year": 2001,
+    "top100": -0.1837,
+    "size-matched top100": 0.0273,
+    "market": -0.1671
+   },
+   {
+    "hold_year": 2002,
+    "top100": 0.1055,
+    "size-matched top100": 0.0743,
+    "market": 0.0236
+   },
+   {
+    "hold_year": 2003,
+    "top100": 0.5947,
+    "size-matched top100": 0.4528,
+    "market": 0.2167
+   },
+   {
+    "hold_year": 2004,
+    "top100": 0.132,
+    "size-matched top100": 0.077,
+    "market": 0.0893
+   },
+   {
+    "hold_year": 2005,
+    "top100": 0.1352,
+    "size-matched top100": 0.1515,
+    "market": 0.1123
+   },
+   {
+    "hold_year": 2006,
+    "top100": 0.1747,
+    "size-matched top100": 0.1605,
+    "market": 0.2131
+   },
+   {
+    "hold_year": 2007,
+    "top100": -0.28,
+    "size-matched top100": -0.2443,
+    "market": -0.1086
+   },
+   {
+    "hold_year": 2008,
+    "top100": -0.1569,
+    "size-matched top100": -0.2469,
+    "market": -0.2692
+   },
+   {
+    "hold_year": 2009,
+    "top100": 0.4743,
+    "size-matched top100": 0.273,
+    "market": 0.1644
+   },
+   {
+    "hold_year": 2010,
+    "top100": 0.4061,
+    "size-matched top100": 0.3091,
+    "market": 0.3154
+   },
+   {
+    "hold_year": 2011,
+    "top100": -0.0274,
+    "size-matched top100": -0.0306,
+    "market": 0.0143
+   },
+   {
+    "hold_year": 2012,
+    "top100": 0.3374,
+    "size-matched top100": 0.272,
+    "market": 0.1986
+   },
+   {
+    "hold_year": 2013,
+    "top100": 0.1405,
+    "size-matched top100": 0.2775,
+    "market": 0.2461
+   },
+   {
+    "hold_year": 2014,
+    "top100": 0.0723,
+    "size-matched top100": 0.0378,
+    "market": 0.0484
+   },
+   {
+    "hold_year": 2015,
+    "top100": -0.0394,
+    "size-matched top100": -0.1229,
+    "market": 0.006
+   },
+   {
+    "hold_year": 2016,
+    "top100": 0.4169,
+    "size-matched top100": 0.2534,
+    "market": 0.1792
+   },
+   {
+    "hold_year": 2017,
+    "top100": 0.3241,
+    "size-matched top100": 0.1963,
+    "market": 0.1382
+   },
+   {
+    "hold_year": 2018,
+    "top100": 0.0428,
+    "size-matched top100": -0.0797,
+    "market": 0.0799
+   },
+   {
+    "hold_year": 2019,
+    "top100": 0.0357,
+    "size-matched top100": -0.0301,
+    "market": 0.0537
+   },
+   {
+    "hold_year": 2020,
+    "top100": 1.0221,
+    "size-matched top100": 0.831,
+    "market": 0.4339
+   },
+   {
+    "hold_year": 2021,
+    "top100": -0.3207,
+    "size-matched top100": -0.2708,
+    "market": -0.152
+   },
+   {
+    "hold_year": 2022,
+    "top100": 0.0864,
+    "size-matched top100": 0.0304,
+    "market": 0.1763
+   },
+   {
+    "hold_year": 2023,
+    "top100": 0.0048,
+    "size-matched top100": -0.0102,
+    "market": 0.2129
+   }
+  ]
+ },
+ "robust_noise": [
+  {
+   "run": 1,
+   "hits100": 9.6667,
+   "auc": 0.6389,
+   "annual_return": 0.1047,
+   "vs_size_matched": 0.0537
+  },
+  {
+   "run": 2,
+   "hits100": 10.1111,
+   "auc": 0.6432,
+   "annual_return": 0.1269,
+   "vs_size_matched": 0.0779
+  },
+  {
+   "run": 3,
+   "hits100": 9.0,
+   "auc": 0.639,
+   "annual_return": 0.1007,
+   "vs_size_matched": 0.0546
+  },
+  {
+   "run": 4,
+   "hits100": 9.0,
+   "auc": 0.6371,
+   "annual_return": 0.094,
+   "vs_size_matched": 0.0434
+  },
+  {
+   "run": 5,
+   "hits100": 9.3333,
+   "auc": 0.6375,
+   "annual_return": 0.1253,
+   "vs_size_matched": 0.076
+  }
+ ],
+ "robust_market": [
+  {
+   "market up": "market down",
+   "avg excess (per yr)": -0.0324,
+   "years": 5,
+   "share of years positive": 0.4
+  },
+  {
+   "market up": "market up",
+   "avg excess (per yr)": 0.0856,
+   "years": 24,
+   "share of years positive": 0.8333
+  }
+ ]
+}

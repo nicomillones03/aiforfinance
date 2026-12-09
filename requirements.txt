@@ -1,0 +1,10 @@
+# Tested with Python 3.12
+numpy==2.5.5
+pandas==2.2.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+jupyter
+# only for the build/ scripts (needs a WRDS account):
+# wrds==3.5.0
