@@ -10,4 +10,4 @@ licence and cannot be redistributed publicly. Put these three files here before 
 | `factors.parquet` (or `.csv.gz` / `.csv`) | Fama-French factors, momentum, T-bill rate, CRSP value-weighted market return |
 
 **Professor / grader:** the three files have been shared with you privately.
-**Anyone else with WRDS access:** the scripts in `build/` show how they were pulled and built (see the main README).
+
